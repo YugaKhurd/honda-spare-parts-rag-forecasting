@@ -94,7 +94,7 @@ honda-rag-forecasting/
 │   ├── retriever.py                  ← Hybrid retrieval (intent + semantic)
 │   └── chroma_db/                    ← Vector store (not on GitHub)
 │
-├── piplines/
+├── pipelines/
 │   └── qa_chain.py                   ← RAG + Groq Q&A chain
 │
 ├── app/
@@ -145,7 +145,7 @@ python forecasting/train_models.py
 python rag/ingest.py
 
 # Test Q&A in terminal
-python piplines/qa_chain.py
+python pipelines/qa_chain.py
 
 # Week 4 — Launch Dashboard
 streamlit run app/streamlit_app.py
@@ -200,13 +200,3 @@ streamlit run app/streamlit_app.py
 | LLM | Groq Llama3 70B (free) |
 | Dashboard | Streamlit + Plotly |
 | Environment | Python 3.12, Anaconda |
-
----
-
-## 📄 License
-
-MIT License — free to use and modify.
-
----
-
-*Built as a portfolio project demonstrating RAG + Time Series Forecasting on real automotive retail data.*
